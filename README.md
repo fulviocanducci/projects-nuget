@@ -12,7 +12,7 @@ The projects focus on practical components for application development, includin
 **Published packages:** Updating automatically &nbsp; | &nbsp; **Total downloads:** Updating automatically
 <!-- nuget-stats:end -->
 
-> The NuGet profile currently lists 38 packages. This catalog groups related packages together where that makes the ecosystem easier to understand. Version and total-download badges are loaded dynamically from NuGet through Shields.io, so they update without manual README edits. Use each NuGet page for full release history and package details.
+> This catalog groups related packages together where that makes the ecosystem easier to understand. The package count and combined download total above are refreshed automatically from NuGet. Version and per-package download badges are also loaded dynamically through Shields.io. Use each NuGet page for full release history and package details.
 
 ## Contents
 
