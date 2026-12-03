@@ -8,7 +8,7 @@ The projects focus on practical components for application development, includin
 - **GitHub:** [fulviocanducci](https://github.com/fulviocanducci)
 - **Packages:** [Browse all Canducci packages on NuGet](https://www.nuget.org/profiles/canducci)
 
-> This catalog is a curated overview. Package versions and download counts change over time; use the NuGet package pages for the latest release information.
+> The NuGet profile currently lists 38 packages. This catalog groups related packages together where that makes the ecosystem easier to understand. This catalog is a curated overview. Package versions and download counts change over time; use the NuGet package pages for the latest release information.
 
 ## Contents
 
@@ -163,6 +163,19 @@ Integration with the OpenCNPJ service for querying Brazilian company registratio
 
 - NuGet: [Canducci.OpenCnpj](https://www.nuget.org/packages/Canducci.OpenCnpj/)
 
+
+### Canducci.FileUpload family
+
+A set of ASP.NET Core file-upload packages for handling uploaded files through reusable abstractions, validation, and pluggable storage integrations.
+
+| Package | Purpose |
+| --- | --- |
+| [Canducci.FileUpload](https://www.nuget.org/packages/Canducci.FileUpload/) | Core file-upload abstractions and upload handling for ASP.NET Core. |
+| [Canducci.FileUpload.Core](https://www.nuget.org/packages/Canducci.FileUpload.Core/) | Core components for the file-upload ecosystem. |
+| [Canducci.FileUpload.FluentValidation](https://www.nuget.org/packages/Canducci.FileUpload.FluentValidation/) | FluentValidation integration for file-upload validation. |
+| [Canducci.FileUpload.Database](https://www.nuget.org/packages/Canducci.FileUpload.Database/) | Database storage integration for uploaded files. |
+| [Canducci.FileUpload.Mongo](https://www.nuget.org/packages/Canducci.FileUpload.Mongo/) | MongoDB storage integration for uploaded files. |
+
 ## Integrations and utilities
 
 ### Canducci.HubDev
@@ -188,6 +201,19 @@ Integration/helper package for Huggy.
 A .NET wrapper package for working with VLC media playback functionality.
 
 - NuGet: [Wrapper.VLC](https://www.nuget.org/packages/Wrapper.VLC/)
+
+
+### Canducci.Forms.Mask
+
+A form-oriented masking package for ASP.NET Core applications. See the NuGet package page for its current API and usage details.
+
+- NuGet: [Canducci.Forms.Mask](https://www.nuget.org/packages/Canducci.Forms.Mask/)
+
+### Canducci.SelectList
+
+A SelectList helper package for ASP.NET Core MVC, providing conversion helpers for enumerable and queryable data sources.
+
+- NuGet: [Canducci.SelectList](https://www.nuget.org/packages/Canducci.SelectList/)
 
 ## Legacy packages
 
