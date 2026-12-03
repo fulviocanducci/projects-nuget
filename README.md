@@ -252,6 +252,7 @@ A set of ASP.NET Core file-upload packages for handling uploaded files through r
 
 #### Canducci.FileUpload
 
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.FileUpload)
 ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.svg?label=downloads)
 
 
@@ -259,6 +260,7 @@ Core file-upload abstractions and upload handling for ASP.NET Core. [NuGet packa
 
 #### Canducci.FileUpload.Core
 
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.FileUpload)
 ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.Core.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.Core.svg?label=downloads)
 
 
@@ -266,6 +268,7 @@ Core components for the file-upload ecosystem. [NuGet package](https://www.nuget
 
 #### Canducci.FileUpload.FluentValidation
 
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.FileUpload)
 ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.FluentValidation.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.FluentValidation.svg?label=downloads)
 
 
@@ -273,6 +276,7 @@ FluentValidation integration for file-upload validation. [NuGet package](https:/
 
 #### Canducci.FileUpload.Database
 
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.FileUpload)
 ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.Database.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.Database.svg?label=downloads)
 
 
@@ -280,6 +284,7 @@ Database storage integration for uploaded files. [NuGet package](https://www.nug
 
 #### Canducci.FileUpload.Mongo
 
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.FileUpload)
 ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.Mongo.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.Mongo.svg?label=downloads)
 
 
@@ -317,6 +322,7 @@ Integration/helper package for Huggy.
 
 ### Wrapper.VLC
 
+- Source: [GitHub repository](https://github.com/fulviocanducci/Wrapper.VLC)
 ![Version](https://img.shields.io/nuget/v/Wrapper.VLC.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Wrapper.VLC.svg?label=downloads)
 
 A .NET wrapper package for working with VLC media playback functionality.
