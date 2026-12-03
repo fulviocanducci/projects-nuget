@@ -62,14 +62,28 @@ Entity Framework Core support for timestamp properties such as creation and upda
 
 ### Canducci.SqlKata.Dapper family
 
-A set of integrations combining [SqlKata](https://sqlkata.com/) and [Dapper](https://github.com/DapperLib/Dapper), with database-specific packages for PostgreSQL, MySQL, and SQL Server.
+A set of integrations combining [SqlKata](https://sqlkata.com/) and [Dapper](https://github.com/DapperLib/Dapper), with database-specific packages.
 
-| Package | Database |
-| --- | --- |
-| [Canducci.SqlKata.Dapper](https://www.nuget.org/packages/Canducci.SqlKata.Dapper/) ![Version](https://img.shields.io/nuget/v/Canducci.SqlKata.Dapper.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.SqlKata.Dapper.svg?label=downloads) | Core integration |
-| [Canducci.SqlKata.Dapper.Postgres](https://www.nuget.org/packages/Canducci.SqlKata.Dapper.Postgres/) ![Version](https://img.shields.io/nuget/v/Canducci.SqlKata.Dapper.Postgres.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.SqlKata.Dapper.Postgres.svg?label=downloads) | PostgreSQL |
-| [Canducci.SqlKata.Dapper.MySql](https://www.nuget.org/packages/Canducci.SqlKata.Dapper.MySql/) ![Version](https://img.shields.io/nuget/v/Canducci.SqlKata.Dapper.MySql.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.SqlKata.Dapper.MySql.svg?label=downloads) | MySQL |
-| [Canducci.SqlKata.Dapper.SqlServer](https://www.nuget.org/packages/Canducci.SqlKata.Dapper.SqlServer/) ![Version](https://img.shields.io/nuget/v/Canducci.SqlKata.Dapper.SqlServer.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.SqlKata.Dapper.SqlServer.svg?label=downloads) | SQL Server |
+#### Canducci.SqlKata.Dapper
+
+
+Core integration. [NuGet package](https://www.nuget.org/packages/Canducci.SqlKata.Dapper/)
+
+#### Canducci.SqlKata.Dapper.Postgres
+
+
+PostgreSQL. [NuGet package](https://www.nuget.org/packages/Canducci.SqlKata.Dapper.Postgres/)
+
+#### Canducci.SqlKata.Dapper.MySql
+
+
+MySQL. [NuGet package](https://www.nuget.org/packages/Canducci.SqlKata.Dapper.MySql/)
+
+#### Canducci.SqlKata.Dapper.SqlServer
+
+
+SQL Server. [NuGet package](https://www.nuget.org/packages/Canducci.SqlKata.Dapper.SqlServer/)
+
 
 ## ASP.NET Core and web development
 
@@ -168,13 +182,31 @@ Integration with the OpenCNPJ service for querying Brazilian company registratio
 
 A set of ASP.NET Core file-upload packages for handling uploaded files through reusable abstractions, validation, and pluggable storage integrations.
 
-| Package | Purpose |
-| --- | --- |
-| [Canducci.FileUpload](https://www.nuget.org/packages/Canducci.FileUpload/) ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.svg?label=downloads) | Core file-upload abstractions and upload handling for ASP.NET Core. |
-| [Canducci.FileUpload.Core](https://www.nuget.org/packages/Canducci.FileUpload.Core/) ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.Core.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.Core.svg?label=downloads) | Core components for the file-upload ecosystem. |
-| [Canducci.FileUpload.FluentValidation](https://www.nuget.org/packages/Canducci.FileUpload.FluentValidation/) ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.FluentValidation.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.FluentValidation.svg?label=downloads) | FluentValidation integration for file-upload validation. |
-| [Canducci.FileUpload.Database](https://www.nuget.org/packages/Canducci.FileUpload.Database/) ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.Database.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.Database.svg?label=downloads) | Database storage integration for uploaded files. |
-| [Canducci.FileUpload.Mongo](https://www.nuget.org/packages/Canducci.FileUpload.Mongo/) ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.Mongo.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.Mongo.svg?label=downloads) | MongoDB storage integration for uploaded files. |
+#### Canducci.FileUpload
+
+
+Core file-upload abstractions and upload handling for ASP.NET Core. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload/)
+
+#### Canducci.FileUpload.Core
+
+
+Core components for the file-upload ecosystem. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.Core/)
+
+#### Canducci.FileUpload.FluentValidation
+
+
+FluentValidation integration for file-upload validation. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.FluentValidation/)
+
+#### Canducci.FileUpload.Database
+
+
+Database storage integration for uploaded files. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.Database/)
+
+#### Canducci.FileUpload.Mongo
+
+
+MongoDB storage integration for uploaded files. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.Mongo/)
+
 
 ## Integrations and utilities
 
@@ -221,9 +253,11 @@ The following packages are part of the published catalog but target older framew
 
 ### CanducciCep
 
+![Version](https://img.shields.io/nuget/v/CanducciCep.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/CanducciCep.svg?label=downloads)
+
 An earlier package for Brazilian postal-code (CEP) functionality.
 
-- NuGet: [CanducciCep](https://www.nuget.org/packages/CanducciCep/) ![Version](https://img.shields.io/nuget/v/CanducciCep.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/CanducciCep.svg?label=downloads)
+- NuGet: [CanducciCep](https://www.nuget.org/packages/CanducciCep/)
 
 ### Canducci.Zip.Mvc
 
