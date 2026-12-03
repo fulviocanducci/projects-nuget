@@ -235,35 +235,45 @@ A set of ASP.NET Core file-upload packages for handling uploaded files through r
 ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.svg?label=downloads)
 
 
-Core file-upload abstractions and upload handling for ASP.NET Core. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload/)
+Core file-upload abstractions and upload handling for ASP.NET Core.
+
+<a href="https://www.nuget.org/packages/Canducci.FileUpload/"><img src="https://cdn.simpleicons.org/nuget/004880" alt="NuGet" height="18"></a> <a href="https://github.com/fulviocanducci/Canducci.FileUpload"><img src="https://cdn.simpleicons.org/github/181717" alt="Source" height="18"></a>
 
 #### Canducci.FileUpload.Core
 
 ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.Core.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.Core.svg?label=downloads)
 
 
-Core components for the file-upload ecosystem. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.Core/)
+Core components for the file-upload ecosystem.
+
+<a href="https://www.nuget.org/packages/Canducci.FileUpload.Core/"><img src="https://cdn.simpleicons.org/nuget/004880" alt="NuGet" height="18"></a> <a href="https://github.com/fulviocanducci/Canducci.FileUpload"><img src="https://cdn.simpleicons.org/github/181717" alt="Source" height="18"></a>
 
 #### Canducci.FileUpload.FluentValidation
 
 ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.FluentValidation.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.FluentValidation.svg?label=downloads)
 
 
-FluentValidation integration for file-upload validation. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.FluentValidation/)
+FluentValidation integration for file-upload validation.
+
+<a href="https://www.nuget.org/packages/Canducci.FileUpload.FluentValidation/"><img src="https://cdn.simpleicons.org/nuget/004880" alt="NuGet" height="18"></a> <a href="https://github.com/fulviocanducci/Canducci.FileUpload"><img src="https://cdn.simpleicons.org/github/181717" alt="Source" height="18"></a>
 
 #### Canducci.FileUpload.Database
 
 ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.Database.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.Database.svg?label=downloads)
 
 
-Database storage integration for uploaded files. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.Database/)
+Database storage integration for uploaded files.
+
+<a href="https://www.nuget.org/packages/Canducci.FileUpload.Database/"><img src="https://cdn.simpleicons.org/nuget/004880" alt="NuGet" height="18"></a> <a href="https://github.com/fulviocanducci/Canducci.FileUpload"><img src="https://cdn.simpleicons.org/github/181717" alt="Source" height="18"></a>
 
 #### Canducci.FileUpload.Mongo
 
 ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.Mongo.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.Mongo.svg?label=downloads)
 
 
-MongoDB storage integration for uploaded files. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.Mongo/)
+MongoDB storage integration for uploaded files.
+
+<a href="https://www.nuget.org/packages/Canducci.FileUpload.Mongo/"><img src="https://cdn.simpleicons.org/nuget/004880" alt="NuGet" height="18"></a> <a href="https://github.com/fulviocanducci/Canducci.FileUpload"><img src="https://cdn.simpleicons.org/github/181717" alt="Source" height="18"></a>
 
 
 ## 🔌 Integrations and utilities
@@ -298,7 +308,7 @@ Integration/helper package for Huggy.
 
 A .NET wrapper package for working with VLC media playback functionality.
 
-- NuGet: [Wrapper.VLC](https://www.nuget.org/packages/Wrapper.VLC/)
+<a href="https://www.nuget.org/packages/Wrapper.VLC/"><img src="https://cdn.simpleicons.org/nuget/004880" alt="NuGet" height="18"></a> <a href="https://github.com/fulviocanducci/Wrapper.VLC"><img src="https://cdn.simpleicons.org/github/181717" alt="Source" height="18"></a>
 
 
 ### Canducci.Forms.Mask
