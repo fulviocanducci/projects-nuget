@@ -1,0 +1,69 @@
+name: Update NuGet statistics
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update NuGet statistics
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          $response = Invoke-RestMethod -Uri "https://azuresearch-usnc.nuget.org/query?q=owner%3Acanducci&take=1000&prerelease=true&semVerLevel=2.0.0"
+          $packages = @($response.data | Where-Object {
+            $owners = @($_.owners)
+            $owners -contains "canducci"
+          })
+
+          if ($response.totalHits -gt $packages.Count) {
+            throw "NuGet returned $($packages.Count) packages, but totalHits is $($response.totalHits). Refusing to publish incomplete statistics."
+          }
+
+          $packageCount = $packages.Count
+          $totalDownloads = ($packages | Measure-Object -Property totalDownloads -Sum).Sum
+          if ($null -eq $totalDownloads) {
+            $totalDownloads = 0
+          }
+
+          $formattedDownloads = ([long]$totalDownloads).ToString("N0", [System.Globalization.CultureInfo]::GetCultureInfo("en-US"))
+          $stats = "**Published packages:** $packageCount &nbsp; | &nbsp; **Total downloads:** $formattedDownloads"
+
+          $readmePath = "README.md"
+          $readme = Get-Content -Path $readmePath -Raw
+          $pattern = '(?s)<!-- nuget-stats:start -->.*?<!-- nuget-stats:end -->'
+          $replacement = "<!-- nuget-stats:start -->`n$stats`n<!-- nuget-stats:end -->"
+
+          if ($readme -notmatch $pattern) {
+            throw "NuGet statistics markers were not found in README.md."
+          }
+
+          $updatedReadme = [regex]::Replace($readme, $pattern, [System.Text.RegularExpressions.MatchEvaluator]{
+            param($match)
+            return $replacement
+          })
+
+          if ($updatedReadme -ne $readme) {
+            Set-Content -Path $readmePath -Value $updatedReadme -NoNewline
+          }
+
+      - name: Commit updated statistics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "Statistics are already up to date."
+            exit 0
+          fi
+          git commit -m "chore: update NuGet statistics"
+          git push
