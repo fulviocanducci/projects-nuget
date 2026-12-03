@@ -1,6 +1,12 @@
 name: Update NuGet statistics
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - README.md
+      - .github/workflows/update-nuget-stats.yml
   schedule:
     - cron: "17 6 * * *"
   workflow_dispatch:
