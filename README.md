@@ -255,35 +255,35 @@ A set of ASP.NET Core file-upload packages for handling uploaded files through r
 ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.svg?label=downloads)
 
 
-Core file-upload abstractions and upload handling for ASP.NET Core. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload/) · [Source](https://github.com/fulviocanducci/Canducci.FileUpload)
+Core file-upload abstractions and upload handling for ASP.NET Core. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload/)
 
 #### Canducci.FileUpload.Core
 
 ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.Core.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.Core.svg?label=downloads)
 
 
-Core components for the file-upload ecosystem. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.Core/) · [Source](https://github.com/fulviocanducci/Canducci.FileUpload)
+Core components for the file-upload ecosystem. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.Core/)
 
 #### Canducci.FileUpload.FluentValidation
 
 ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.FluentValidation.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.FluentValidation.svg?label=downloads)
 
 
-FluentValidation integration for file-upload validation. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.FluentValidation/) · [Source](https://github.com/fulviocanducci/Canducci.FileUpload)
+FluentValidation integration for file-upload validation. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.FluentValidation/)
 
 #### Canducci.FileUpload.Database
 
 ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.Database.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.Database.svg?label=downloads)
 
 
-Database storage integration for uploaded files. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.Database/) · [Source](https://github.com/fulviocanducci/Canducci.FileUpload)
+Database storage integration for uploaded files. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.Database/)
 
 #### Canducci.FileUpload.Mongo
 
 ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.Mongo.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.Mongo.svg?label=downloads)
 
 
-MongoDB storage integration for uploaded files. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.Mongo/) · [Source](https://github.com/fulviocanducci/Canducci.FileUpload)
+MongoDB storage integration for uploaded files. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.Mongo/)
 
 
 ## Integrations and utilities
@@ -322,7 +322,6 @@ Integration/helper package for Huggy.
 A .NET wrapper package for working with VLC media playback functionality.
 
 - NuGet: [Wrapper.VLC](https://www.nuget.org/packages/Wrapper.VLC/)
-- Source: [GitHub repository](https://github.com/fulviocanducci/Wrapper.VLC)
 
 
 ### Canducci.Forms.Mask
