@@ -8,6 +8,10 @@ The projects focus on practical components for application development, includin
 - **GitHub:** [fulviocanducci](https://github.com/fulviocanducci)
 - **Packages:** [Browse all Canducci packages on NuGet](https://www.nuget.org/profiles/canducci)
 
+<!-- nuget-stats:start -->
+**Published packages:** Updating automatically &nbsp; | &nbsp; **Total downloads:** Updating automatically
+<!-- nuget-stats:end -->
+
 > The NuGet profile currently lists 38 packages. This catalog groups related packages together where that makes the ecosystem easier to understand. Version and total-download badges are loaded dynamically from NuGet through Shields.io, so they update without manual README edits. Use each NuGet page for full release history and package details.
 
 ## Contents
