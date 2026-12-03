@@ -51,6 +51,7 @@ Entity Framework Core extensions for synchronizing navigation collections. Synch
 A pagination library for .NET applications. It provides paginated result collections that can be used to expose page information and navigate through data sets.
 
 - NuGet: [Canducci.Pagination](https://www.nuget.org/packages/Canducci.Pagination/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.Paginated)
 
 ### Canducci.Pagination.Mvc
 
@@ -59,6 +60,7 @@ A pagination library for .NET applications. It provides paginated result collect
 MVC and Razor Pages integration for the Canducci pagination ecosystem. It provides helpers for rendering pagination navigation in ASP.NET Core views.
 
 - NuGet: [Canducci.Pagination.Mvc](https://www.nuget.org/packages/Canducci.Pagination.Mvc/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.Paginated)
 
 ### Canducci.SoftDelete
 
@@ -67,6 +69,7 @@ MVC and Razor Pages integration for the Canducci pagination ecosystem. It provid
 Entity Framework Core functionality for soft deletion, allowing records to be logically deleted instead of being physically removed from the database.
 
 - NuGet: [Canducci.SoftDelete](https://www.nuget.org/packages/Canducci.SoftDelete/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.SoftDelete)
 
 ### Canducci.EntityFrameworkCore.Timestamps
 
@@ -75,6 +78,7 @@ Entity Framework Core functionality for soft deletion, allowing records to be lo
 Entity Framework Core support for timestamp properties such as creation and update dates.
 
 - NuGet: [Canducci.EntityFrameworkCore.Timestamps](https://www.nuget.org/packages/Canducci.EntityFrameworkCore.Timestamps/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.EntityFrameworkCore.Timestamps)
 
 ### Canducci.SqlKata.Dapper family
 
@@ -85,28 +89,28 @@ A set of integrations combining [SqlKata](https://sqlkata.com/) and [Dapper](htt
 ![Version](https://img.shields.io/nuget/v/Canducci.SqlKata.Dapper.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.SqlKata.Dapper.svg?label=downloads)
 
 
-Core integration. [NuGet package](https://www.nuget.org/packages/Canducci.SqlKata.Dapper/)
+Core integration. [NuGet package](https://www.nuget.org/packages/Canducci.SqlKata.Dapper/) · [Source](https://github.com/fulviocanducci/Canducci.SqlKata.Dapper)
 
 #### Canducci.SqlKata.Dapper.Postgres
 
 ![Version](https://img.shields.io/nuget/v/Canducci.SqlKata.Dapper.Postgres.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.SqlKata.Dapper.Postgres.svg?label=downloads)
 
 
-PostgreSQL. [NuGet package](https://www.nuget.org/packages/Canducci.SqlKata.Dapper.Postgres/)
+PostgreSQL. [NuGet package](https://www.nuget.org/packages/Canducci.SqlKata.Dapper.Postgres/) · [Source](https://github.com/fulviocanducci/Canducci.SqlKata.Dapper)
 
 #### Canducci.SqlKata.Dapper.MySql
 
 ![Version](https://img.shields.io/nuget/v/Canducci.SqlKata.Dapper.MySql.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.SqlKata.Dapper.MySql.svg?label=downloads)
 
 
-MySQL. [NuGet package](https://www.nuget.org/packages/Canducci.SqlKata.Dapper.MySql/)
+MySQL. [NuGet package](https://www.nuget.org/packages/Canducci.SqlKata.Dapper.MySql/) · [Source](https://github.com/fulviocanducci/Canducci.SqlKata.Dapper)
 
 #### Canducci.SqlKata.Dapper.SqlServer
 
 ![Version](https://img.shields.io/nuget/v/Canducci.SqlKata.Dapper.SqlServer.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.SqlKata.Dapper.SqlServer.svg?label=downloads)
 
 
-SQL Server. [NuGet package](https://www.nuget.org/packages/Canducci.SqlKata.Dapper.SqlServer/)
+SQL Server. [NuGet package](https://www.nuget.org/packages/Canducci.SqlKata.Dapper.SqlServer/) · [Source](https://github.com/fulviocanducci/Canducci.SqlKata.Dapper)
 
 
 ## ASP.NET Core and web development
@@ -127,6 +131,7 @@ ASP.NET Core MVC model binding and conversion helpers for Select2. It binds Sele
 Validation components for .NET applications, designed to provide reusable validation rules for common Brazilian data formats and application forms.
 
 - NuGet: [Canducci.Validations](https://www.nuget.org/packages/Canducci.Validations/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.Validations)
 
 ### Canducci.Slug
 
@@ -135,6 +140,7 @@ Validation components for .NET applications, designed to provide reusable valida
 Utilities for generating URL-friendly slugs from text.
 
 - NuGet: [Canducci.Slug](https://www.nuget.org/packages/Canducci.Slug/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.Slug)
 
 ## Security and validation
 
@@ -154,6 +160,7 @@ An attribute-based .NET library for masking sensitive information in objects. It
 A password-generation and password-hashing package for .NET applications.
 
 - NuGet: [Canducci.GeneratePassword](https://www.nuget.org/packages/Canducci.GeneratePassword/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.GeneratePassword)
 
 ### Canducci.GeneratePassword.Extensions.DependencyInjection
 
@@ -162,6 +169,7 @@ A password-generation and password-hashing package for .NET applications.
 Dependency injection integration for the Canducci.GeneratePassword package.
 
 - NuGet: [Canducci.GeneratePassword.Extensions.DependencyInjection](https://www.nuget.org/packages/Canducci.GeneratePassword.Extensions.DependencyInjection/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.GeneratePassword)
 
 ### Canducci.GeneratePassword.Argon2id
 
@@ -170,6 +178,7 @@ Dependency injection integration for the Canducci.GeneratePassword package.
 An Argon2id password-hashing integration for applications that need this password-hashing algorithm.
 
 - NuGet: [Canducci.GeneratePassword.Argon2id](https://www.nuget.org/packages/Canducci.GeneratePassword.Argon2id/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.GeneratePassword)
 
 ### Canducci.GeneratePassword.Argon2id.Extensions.DependencyInjection
 
@@ -178,6 +187,7 @@ An Argon2id password-hashing integration for applications that need this passwor
 Dependency injection extensions for the Argon2id password-hashing package.
 
 - NuGet: [Canducci.GeneratePassword.Argon2id.Extensions.DependencyInjection](https://www.nuget.org/packages/Canducci.GeneratePassword.Argon2id.Extensions.DependencyInjection/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.GeneratePassword)
 
 ## Data, files, and productivity
 
@@ -188,6 +198,7 @@ Dependency injection extensions for the Argon2id password-hashing package.
 Extension methods for working with Excel spreadsheets and queryable or enumerable data sources, built on the ClosedXML ecosystem.
 
 - NuGet: [Canducci.Excel](https://www.nuget.org/packages/Canducci.Excel/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.Excel)
 
 ### Canducci.GraphQLQuery
 
@@ -196,6 +207,7 @@ Extension methods for working with Excel spreadsheets and queryable or enumerabl
 A utility library for building GraphQL query representations and working with query data in .NET applications.
 
 - NuGet: [Canducci.GraphQLQuery](https://www.nuget.org/packages/Canducci.GraphQLQuery/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.GraphQLQuery)
 
 ### Canducci.GraphQLQuery.CustomTypes
 
@@ -204,6 +216,7 @@ A utility library for building GraphQL query representations and working with qu
 Additional custom type support for Canducci.GraphQLQuery, including custom scalar-type scenarios.
 
 - NuGet: [Canducci.GraphQLQuery.CustomTypes](https://www.nuget.org/packages/Canducci.GraphQLQuery.CustomTypes/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.GraphQLQuery)
 
 ### Canducci.Zip
 
@@ -212,6 +225,7 @@ Additional custom type support for Canducci.GraphQLQuery, including custom scala
 Utilities for working with Brazilian postal-code (CEP) and address-related data.
 
 - NuGet: [Canducci.Zip](https://www.nuget.org/packages/Canducci.Zip/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.ZipCode)
 
 ### Canducci.OpenZip
 
@@ -220,6 +234,7 @@ Utilities for working with Brazilian postal-code (CEP) and address-related data.
 Integration with the OpenCEP service for querying Brazilian postal-code information.
 
 - NuGet: [Canducci.OpenZip](https://www.nuget.org/packages/Canducci.OpenZip/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.OpenZip)
 
 ### Canducci.OpenCnpj
 
@@ -228,6 +243,7 @@ Integration with the OpenCEP service for querying Brazilian postal-code informat
 Integration with the OpenCNPJ service for querying Brazilian company registration information.
 
 - NuGet: [Canducci.OpenCnpj](https://www.nuget.org/packages/Canducci.OpenCnpj/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.OpenCnpj)
 
 
 ### Canducci.FileUpload family
@@ -239,35 +255,35 @@ A set of ASP.NET Core file-upload packages for handling uploaded files through r
 ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.svg?label=downloads)
 
 
-Core file-upload abstractions and upload handling for ASP.NET Core. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload/)
+Core file-upload abstractions and upload handling for ASP.NET Core. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload/) · [Source](https://github.com/fulviocanducci/Canducci.FileUpload)
 
 #### Canducci.FileUpload.Core
 
 ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.Core.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.Core.svg?label=downloads)
 
 
-Core components for the file-upload ecosystem. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.Core/)
+Core components for the file-upload ecosystem. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.Core/) · [Source](https://github.com/fulviocanducci/Canducci.FileUpload)
 
 #### Canducci.FileUpload.FluentValidation
 
 ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.FluentValidation.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.FluentValidation.svg?label=downloads)
 
 
-FluentValidation integration for file-upload validation. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.FluentValidation/)
+FluentValidation integration for file-upload validation. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.FluentValidation/) · [Source](https://github.com/fulviocanducci/Canducci.FileUpload)
 
 #### Canducci.FileUpload.Database
 
 ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.Database.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.Database.svg?label=downloads)
 
 
-Database storage integration for uploaded files. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.Database/)
+Database storage integration for uploaded files. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.Database/) · [Source](https://github.com/fulviocanducci/Canducci.FileUpload)
 
 #### Canducci.FileUpload.Mongo
 
 ![Version](https://img.shields.io/nuget/v/Canducci.FileUpload.Mongo.svg?label=version) ![Downloads](https://img.shields.io/nuget/dt/Canducci.FileUpload.Mongo.svg?label=downloads)
 
 
-MongoDB storage integration for uploaded files. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.Mongo/)
+MongoDB storage integration for uploaded files. [NuGet package](https://www.nuget.org/packages/Canducci.FileUpload.Mongo/) · [Source](https://github.com/fulviocanducci/Canducci.FileUpload)
 
 
 ## Integrations and utilities
@@ -279,6 +295,7 @@ MongoDB storage integration for uploaded files. [NuGet package](https://www.nuge
 Client/helper library for the HubDev service.
 
 - NuGet: [Canducci.HubDev](https://www.nuget.org/packages/Canducci.HubDev/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.HubDev)
 
 ### Canducci.HubDev.Web
 
@@ -287,6 +304,7 @@ Client/helper library for the HubDev service.
 Web integration package for the HubDev ecosystem.
 
 - NuGet: [Canducci.HubDev.Web](https://www.nuget.org/packages/Canducci.HubDev.Web/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.HubDev)
 
 ### Canducci.Huggy
 
@@ -295,6 +313,7 @@ Web integration package for the HubDev ecosystem.
 Integration/helper package for Huggy.
 
 - NuGet: [Canducci.Huggy](https://www.nuget.org/packages/Canducci.Huggy/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Huggy)
 
 ### Wrapper.VLC
 
@@ -303,6 +322,7 @@ Integration/helper package for Huggy.
 A .NET wrapper package for working with VLC media playback functionality.
 
 - NuGet: [Wrapper.VLC](https://www.nuget.org/packages/Wrapper.VLC/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Wrapper.VLC)
 
 
 ### Canducci.Forms.Mask
@@ -312,6 +332,7 @@ A .NET wrapper package for working with VLC media playback functionality.
 A form-oriented masking package for ASP.NET Core applications. See the NuGet package page for its current API and usage details.
 
 - NuGet: [Canducci.Forms.Mask](https://www.nuget.org/packages/Canducci.Forms.Mask/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.Forms.Mask)
 
 ### Canducci.SelectList
 
@@ -320,6 +341,7 @@ A form-oriented masking package for ASP.NET Core applications. See the NuGet pac
 A SelectList helper package for ASP.NET Core MVC, providing conversion helpers for enumerable and queryable data sources.
 
 - NuGet: [Canducci.SelectList](https://www.nuget.org/packages/Canducci.SelectList/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/Canducci.SelectList)
 
 ## Legacy packages
 
@@ -332,6 +354,7 @@ The following packages are part of the published catalog but target older framew
 An earlier package for Brazilian postal-code (CEP) functionality.
 
 - NuGet: [CanducciCep](https://www.nuget.org/packages/CanducciCep/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/SlnCanducciZip)
 
 ### Canducci.Zip.Mvc
 
@@ -340,6 +363,7 @@ An earlier package for Brazilian postal-code (CEP) functionality.
 MVC integration for the Canducci.Zip package.
 
 - NuGet: [Canducci.Zip.Mvc](https://www.nuget.org/packages/Canducci.Zip.Mvc/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/SlnCanducciZip)
 
 ### Canducci.Zip.Mvc.Core
 
@@ -348,6 +372,7 @@ MVC integration for the Canducci.Zip package.
 An earlier ASP.NET Core MVC integration for Canducci.Zip. NuGet currently marks this package as deprecated.
 
 - NuGet: [Canducci.Zip.Mvc.Core](https://www.nuget.org/packages/Canducci.Zip.Mvc.Core/)
+- Source: [GitHub repository](https://github.com/fulviocanducci/SlnCanducciZip)
 
 ---
 
